@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "OIDCParity"
+abstract: "A passive OAuth 2.0 / OpenID Connect misconfiguration scanner for captured HTTP traffic."
+type: software
+authors:
+  - family-names: Savajiyani
+    given-names: Ketankumar
+    orcid: "https://orcid.org/0009-0008-2199-5795"
+    email: imketan@gmail.com
+    affiliation: "Independent Researcher"
+version: 1.0.0
+date-released: 2026-12-31
+doi: 10.5281/zenodo.25851055
+license: Apache-2.0
+repository-code: "https://github.com/ketans207/oidcparity"
+keywords:
+  - OAuth 2.0
+  - OpenID Connect
+  - security
+  - HAR
+  - static analysis
