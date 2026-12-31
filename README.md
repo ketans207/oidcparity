@@ -17,7 +17,7 @@ Most scanners check one request at a time. OIDCParity also looks across the whol
 - **Scope baselines.** Declare the most each client may request, and it flags anything over that,
   both in the request and in what the token endpoint actually granted.
 
-> **Status:** v0.2 (early development). The rule set is small and interfaces may change.
+> **Status:** v1.0, a research artifact. The rule set is small and interfaces may change. The rule set is small and interfaces may change.
 >
 > OIDCParity is an independent open-source project. It is not affiliated with, certified by, or endorsed by the OpenID Foundation. "OpenID" is a trademark of the OpenID Foundation.
 
