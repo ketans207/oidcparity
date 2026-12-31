@@ -1,0 +1,6 @@
+{
+  "clients": {
+    "*": { "maxScopes": ["openid", "profile", "email"] },
+    "kiosk": { "maxScopes": ["openid"] }
+  }
+}

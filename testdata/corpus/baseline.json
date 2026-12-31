@@ -1,0 +1,18 @@
+{
+  "clients": {
+    "*": {
+      "maxScopes": [
+        "openid",
+        "profile",
+        "email",
+        "offline_access",
+        "orders.read"
+      ]
+    },
+    "kiosk": {
+      "maxScopes": [
+        "openid"
+      ]
+    }
+  }
+}
