@@ -175,6 +175,12 @@ New rules live in `internal/rules`. A per-entry rule is a small function over on
 needs the whole capture goes in `capture.go`. Add a unit test with synthetic data, and add the new rule's faults
 and hard negatives to `testdata/gen_corpus.py` so the evaluation covers it.
 
+## Citation
+
+If you use OIDCParity in research, please cite it. GitHub's "Cite this repository" button uses `CITATION.cff`.
+
+Savajiyani, K. (2026). *OIDCParity* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25851055
+
 ## License
 
 Apache License 2.0. See [LICENSE](LICENSE).
