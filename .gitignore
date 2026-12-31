@@ -1,0 +1,13 @@
+# Build output
+/oidcparity
+/dist/
+
+# Captures often contain live tokens and cookies. Never commit them.
+*.har
+!testdata/sample.har
+!testdata/corpus/*.har
+
+# Editor and OS files
+.idea/
+.vscode/
+.DS_Store
